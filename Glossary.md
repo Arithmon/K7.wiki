@@ -367,9 +367,9 @@ Calculation or result pending refinement.
 ## Cross-References
 
 For more detailed explanations:
-- **Mathematical foundations**: See [[Paper S1 Foundations|S1: Foundations]]
-- **Particle physics background**: See [[Paper Main Framework|Main Paper]] Section 1
-- **Experimental values**: See [[Paper S2 Derivations|S2: Derivations]]
+- **Mathematical foundations**: See [[S1: Foundations|Paper S1 Foundations]]
+- **Particle physics background**: See [[Main Paper|Paper Main Framework]] Section 1
+- **Experimental values**: See [[S2: Derivations|Paper S2 Derivations]]
 - **Common questions**: See [[FAQ]]
 
 ## Contributing

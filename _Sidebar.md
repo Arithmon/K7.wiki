@@ -12,11 +12,11 @@
 * [[For Formalization Experts]]
 
 **Papers**
-* [[Paper Main Framework|Main Framework]]
-* [[Paper S1 Foundations|S1: Foundations]]
-* [[Paper S2 Derivations|S2: Derivations]]
-* [[Paper Explicit G2 Metric|Explicit G₂ Metric]]
-* [[Paper Spectral Geometry|Spectral Geometry]]
+* [[Main Framework|Paper Main Framework]]
+* [[S1: Foundations|Paper S1 Foundations]]
+* [[S2: Derivations|Paper S2 Derivations]]
+* [[Explicit G₂ Metric|Paper Explicit G2 Metric]]
+* [[Spectral Geometry|Paper Spectral Geometry]]
 
 **Reference**
 * [[Observable Reference]]
@@ -25,13 +25,13 @@
 * [[Independent Validations]]
 
 **Blog Posts**
-* [[Blog Roberto Carlos Geometry|Roberto Carlos' Geometry]]
-* [[Blog Lice of the Universe|Lice of the Universe]]
-* [[Blog The Algebra That Waited|The Algebra That Waited]]
-* [[Blog Gift from Bit|Gift from Bit]]
-* [[Blog On What Comes First|On What Comes First]]
-* [[Blog Joyce Theorem in Lean|Joyce's Theorem in Lean]]
-* [[Blog 13 Theorems Zero Trust|13 Theorems, Zero Trust]]
+* [[Roberto Carlos' Geometry|Blog Roberto Carlos Geometry]]
+* [[Lice of the Universe|Blog Lice of the Universe]]
+* [[The Algebra That Waited|Blog The Algebra That Waited]]
+* [[Gift from Bit|Blog Gift from Bit]]
+* [[On What Comes First|Blog On What Comes First]]
+* [[Joyce's Theorem in Lean|Blog Joyce Theorem in Lean]]
+* [[13 Theorems, Zero Trust|Blog 13 Theorems Zero Trust]]
 
 **Project**
 * [[Lean Formalization]]

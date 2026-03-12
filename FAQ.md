@@ -208,7 +208,7 @@ Honest assessment requires reporting both successes and areas needing refinement
 - Precision tests of exact relations
 - Cosmological observations: Dark energy density
 
-See the [[Paper Main Framework|Main Paper]] for detailed falsification criteria.
+See the [[Main Paper|Paper Main Framework]] for detailed falsification criteria.
 
 ### What would definitively falsify GIFT?
 
@@ -344,10 +344,10 @@ See [CONTRIBUTING.md](https://github.com/gift-framework/GIFT/blob/main/CONTRIBUT
 Depends on background:
 
 **General science literacy**: Start with [[Home]], then [[GIFT for Everyone]]
-**Undergraduate physics**: [[Paper Main Framework|Main paper]] Section 1-4, then notebook
-**Graduate student**: [[Paper Main Framework|Main paper]] fully, then [[Paper S1 Foundations|S1]] & [[Paper S2 Derivations|S2]]
-**Professional physicist**: [[Paper Main Framework|Main paper]], [[Paper S2 Derivations|S2]] (derivations + falsification)
-**Mathematician**: [[Paper S1 Foundations|S1]] (foundations) and [[Paper S2 Derivations|S2]] (derivations)
+**Undergraduate physics**: [[Main paper|Paper Main Framework]] Section 1-4, then notebook
+**Graduate student**: [[Main paper|Paper Main Framework]] fully, then [[S1|Paper S1 Foundations]] & [[S2|Paper S2 Derivations]]
+**Professional physicist**: [[Main paper|Paper Main Framework]], [[S2|Paper S2 Derivations]] (derivations + falsification)
+**Mathematician**: [[S1|Paper S1 Foundations]] (foundations) and [[S2|Paper S2 Derivations]] (derivations)
 
 ### Is there a paper I can cite?
 
@@ -381,7 +381,7 @@ Please cite appropriately (see [[Citation Guide]]) and note any modifications.
 - [[Home]]: Overview
 - [[Repository Structure]]: Repository organization
 - [[Glossary]]: Technical definitions
-- [[Paper S1 Foundations|S1]], [[Paper S2 Derivations|S2]]: Detailed derivations
+- [[S1|Paper S1 Foundations]], [[S2|Paper S2 Derivations]]: Detailed derivations
 
 **Open an issue**:
 - https://github.com/gift-framework/GIFT/issues
