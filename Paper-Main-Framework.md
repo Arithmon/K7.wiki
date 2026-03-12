@@ -54,9 +54,9 @@ Framework proposing that 19 Standard Model dimensionless parameters emerge as to
 
 ## Related
 
-- [[Paper-S1-Foundations]] — Mathematical foundations
-- [[Paper-S2-Derivations]] — Complete derivations
-- [[Paper-Explicit-G2-Metric]] — Numerical G₂ metric
-- [[Paper-Spectral-Geometry]] — KK spectrum
+- [[Paper S1 Foundations]] — Mathematical foundations
+- [[Paper S2 Derivations]] — Complete derivations
+- [[Paper Explicit G2 Metric]] — Numerical G₂ metric
+- [[Paper Spectral Geometry]] — KK spectrum
 - [[Observable Reference]] — Full prediction catalog
 - [[Statistical Evidence]] — 7-component validation

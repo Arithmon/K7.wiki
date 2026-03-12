@@ -46,7 +46,7 @@ Weyl = (dim(G₂)+1)/N_gen = b₂/N_gen − p₂ = dim(G₂) − rank(E₈) − 
 
 ## Related
 
-- [[Paper-Main-Framework]] — Main paper
-- [[Paper-S2-Derivations]] — All 33 derivations
-- [[Paper-Explicit-G2-Metric]] — Numerical metric
+- [[Paper Main Framework]] — Main paper
+- [[Paper S2 Derivations]] — All 33 derivations
+- [[Paper Explicit G2 Metric]] — Numerical metric
 - [[Glossary]] — Term definitions

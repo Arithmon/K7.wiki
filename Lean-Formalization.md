@@ -102,5 +102,5 @@ Completes in ~30 seconds (warm cache). CI rebuilds on every commit.
 ## Related
 
 - [[For Formalization Experts]] — Methodology and context
-- [[Paper-Main-Framework]] — Physics predictions these proofs certify
-- [[Paper-S2-Derivations]] — The derivations being formalized
+- [[Paper Main Framework]] — Physics predictions these proofs certify
+- [[Paper S2 Derivations]] — The derivations being formalized

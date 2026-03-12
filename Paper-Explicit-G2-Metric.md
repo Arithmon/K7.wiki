@@ -71,7 +71,7 @@ Three-scale structure:
 
 ## Related
 
-- [[Paper-Main-Framework]] — Physics application
-- [[Paper-S1-Foundations]] — TCS construction theory
-- [[Paper-Spectral-Geometry]] — Spectral analysis of this metric
+- [[Paper Main Framework]] — Physics application
+- [[Paper S1 Foundations]] — TCS construction theory
+- [[Paper Spectral Geometry]] — Spectral analysis of this metric
 - [[For Geometers]] — Computational pipeline overview

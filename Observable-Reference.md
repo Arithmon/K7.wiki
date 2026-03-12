@@ -428,7 +428,7 @@ Results: [`publications/references/observables.csv`](https://github.com/gift-fra
 - Koide, Y. "Fermion-boson two-body model." Lett. Nuovo Cim. 34 (1982)
 - Particle Data Group (2024), Review of Particle Physics
 - Planck Collaboration (2020), Cosmological parameters
-- GIFT Publications: [[Paper-Main-Framework]], [[Paper-S2-Derivations]]
+- GIFT Publications: [[Paper Main Framework]], [[Paper S2 Derivations]]
 
 ---
 

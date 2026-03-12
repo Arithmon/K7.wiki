@@ -61,7 +61,7 @@ Provides complete algebraic derivations for all 33 dimensionless predictions fro
 
 ## Related
 
-- [[Paper-Main-Framework]] — Main paper
-- [[Paper-S1-Foundations]] — Mathematical foundations
+- [[Paper Main Framework]] — Main paper
+- [[Paper S1 Foundations]] — Mathematical foundations
 - [[Observable Reference]] — Complete observable catalog
 - [[Lean Formalization]] — Machine-checked proofs

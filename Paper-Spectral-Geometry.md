@@ -84,7 +84,7 @@ First explicit numerical computation of Kaluza-Klein spectrum on compact G₂ ma
 
 ## Related
 
-- [[Paper-Explicit-G2-Metric]] — The metric this paper analyzes
-- [[Paper-Main-Framework]] — Physics predictions from this geometry
-- [[Paper-S1-Foundations]] — TCS construction theory
+- [[Paper Explicit G2 Metric]] — The metric this paper analyzes
+- [[Paper Main Framework]] — Physics predictions from this geometry
+- [[Paper S1 Foundations]] — TCS construction theory
 - [[Observable Reference]] — Predictions catalog
