@@ -1,0 +1,1 @@
+GIFT v3.3 | [GitHub](https://github.com/gift-framework/GIFT) | [Core](https://github.com/gift-framework/core) | [Blueprint](https://gift-framework.github.io/core/) | [Substack](https://giftheory.substack.com/) | [Zenodo](https://doi.org/10.5281/zenodo.18837071) | MIT License
