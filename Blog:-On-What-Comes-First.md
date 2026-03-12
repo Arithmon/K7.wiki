@@ -1,4 +1,4 @@
-> Originally published on [giftheory.substack.com](https://giftheory.substack.com/)
+> Originally published on [giftheory.substack.com](https://giftheory.substack.com/p/on-what-comes-first)
 
 # On What Comes First
 Humility Before the Numbers

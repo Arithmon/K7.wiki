@@ -1,4 +1,4 @@
-> Originally published on [giftheory.substack.com](https://giftheory.substack.com/)
+> Originally published on [giftheory.substack.com](https://giftheory.substack.com/p/the-geometry-of-the-impossible)
 
 # The Geometry of the Impossible
 ## What Roberto Carlos Knew (Without Knowing He Knew It)

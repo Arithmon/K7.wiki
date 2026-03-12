@@ -15,7 +15,7 @@ The scientific validity of any theoretical framework is strengthened when indepe
 ### Citation
 **Theodorsson, Tryggvi.** (2026). "The Geometric Equation of State: Conservation of Action in the E₈ Vacuum." *Independent manuscript*, 42 pp.
 
-- **File**: [`geometric_vacuum_final_v20260130_0559.pdf`](https://github.com/gift-framework/GIFT/blob/main/docs/geometric_vacuum_final_v20260130_0559.pdf)
+- **File**: *Manuscript on file (not publicly hosted)*
 - **GIFT Citation**: References [15, 16] in the manuscript
 
 ### Convergent Results
@@ -57,7 +57,7 @@ Two independent frameworks deriving sin²θ_W = 3/13 from E₈/G₂ geometry wit
 ### Citation
 **Zhou, Changzheng & Zhou, Ziqing.** (2026). "Geometrization of Manifold G String Theory as a Low-Energy Geometric Fixed Point Under Topological Backgrounds." *Independent manuscript*.
 
-- **File**: [`GeometrizationofManifoldGStringTheory...pdf`](https://github.com/gift-framework/GIFT/blob/main/docs/GeometrizationofManifoldGStringTheoryasaLow-EnergyGeometricFixedPointUnderTopologicalBackgrounds.pdf)
+- **File**: *Manuscript on file (not publicly hosted)*
 
 ### Relevant Connections
 

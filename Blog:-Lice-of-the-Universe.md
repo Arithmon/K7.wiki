@@ -1,4 +1,4 @@
-> Originally published on [giftheory.substack.com](https://giftheory.substack.com/)
+> Originally published on [giftheory.substack.com](https://giftheory.substack.com/p/the-lice-of-the-universe)
 
 # The Lice of the Universe
 ## What We Cannot Perceive, and What That Means for Extra Dimensions

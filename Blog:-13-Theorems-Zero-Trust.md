@@ -1,4 +1,4 @@
-> Originally published on [giftheory.substack.com](https://giftheory.substack.com/)
+> Originally published on [giftheory.substack.com](https://giftheory.substack.com/p/13-theorems-zero-trust-required)
 
 # 13 Theorems, Zero Trust Required
 GIFT meets Lean 4

@@ -1,4 +1,4 @@
-> Originally published on [giftheory.substack.com](https://giftheory.substack.com/)
+> Originally published on [giftheory.substack.com](https://giftheory.substack.com/p/the-algebra-that-waited)
 
 # The Algebra That Waited
 On octonions, patience, and a 43-year puzzle

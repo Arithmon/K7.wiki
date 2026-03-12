@@ -1,4 +1,4 @@
-> Originally published on [giftheory.substack.com](https://giftheory.substack.com/)
+> Originally published on [giftheory.substack.com](https://giftheory.substack.com/p/joyces-theorem-now-in-lean)
 
 # Joyce’s Theorem, Now in Lean
 Toward machine-verified existence of G₂ manifolds
