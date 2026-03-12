@@ -140,8 +140,8 @@ lean_proof = result.certificate.to_lean()
 
 **Code repository**: [github.com/gift-framework/core](https://github.com/gift-framework/core)
 
-**Related documentation**: [[Paper:-S1-Foundations|S1: Foundations]]
+**Related documentation**: [[Paper-S1-Foundations|S1: Foundations]]
 
 ---
 
-*`gift_core` is part of the GIFT Framework v3.3. For the physics application, see the [[Paper:-Main-Framework|main paper]].*
+*`gift_core` is part of the GIFT Framework v3.3. For the physics application, see the [[Paper-Main-Framework|main paper]].*

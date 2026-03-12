@@ -21,11 +21,11 @@ Complete index of all wiki pages.
 ## Papers
 | Page | Description |
 |------|-------------|
-| [[Paper:-Main-Framework]] | Main paper: 33 predictions, 0.24% mean deviation |
-| [[Paper:-S1-Foundations]] | S1: E₈, G₂, K₇ mathematical foundations |
-| [[Paper:-S2-Derivations]] | S2: Complete derivations for all 33 observables |
-| [[Paper:-Explicit-G2-Metric]] | 169-parameter Chebyshev-Cholesky G₂ metric |
-| [[Paper:-Spectral-Geometry]] | KK spectrum, Betti numbers, mass hierarchy |
+| [[Paper-Main-Framework]] | Main paper: 33 predictions, 0.24% mean deviation |
+| [[Paper-S1-Foundations]] | S1: E₈, G₂, K₇ mathematical foundations |
+| [[Paper-S2-Derivations]] | S2: Complete derivations for all 33 observables |
+| [[Paper-Explicit-G2-Metric]] | 169-parameter Chebyshev-Cholesky G₂ metric |
+| [[Paper-Spectral-Geometry]] | KK spectrum, Betti numbers, mass hierarchy |
 
 ## Reference Data
 | Page | Description |
@@ -38,13 +38,13 @@ Complete index of all wiki pages.
 ## Blog Posts
 | Page | Description |
 |------|-------------|
-| [[Blog:-Roberto-Carlos-Geometry]] | The geometry of impossible curves |
-| [[Blog:-Lice-of-the-Universe]] | Why the universe's constants aren't arbitrary |
-| [[Blog:-The-Algebra-That-Waited]] | E₈ and the algebra behind physics |
-| [[Blog:-Gift-from-Bit]] | Information-theoretic foundations |
-| [[Blog:-On-What-Comes-First]] | Geometry before physics |
-| [[Blog:-Joyce-Theorem-in-Lean]] | Formalizing G₂ existence in Lean 4 |
-| [[Blog:-13-Theorems-Zero-Trust]] | Trust nothing, verify everything |
+| [[Blog-Roberto-Carlos-Geometry]] | The geometry of impossible curves |
+| [[Blog-Lice-of-the-Universe]] | Why the universe's constants aren't arbitrary |
+| [[Blog-The-Algebra-That-Waited]] | E₈ and the algebra behind physics |
+| [[Blog-Gift-from-Bit]] | Information-theoretic foundations |
+| [[Blog-On-What-Comes-First]] | Geometry before physics |
+| [[Blog-Joyce-Theorem-in-Lean]] | Formalizing G₂ existence in Lean 4 |
+| [[Blog-13-Theorems-Zero-Trust]] | Trust nothing, verify everything |
 
 ## Project
 | Page | Description |

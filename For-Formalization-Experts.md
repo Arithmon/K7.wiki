@@ -209,10 +209,10 @@ The methodological contribution is independent of GIFT's physical correctness. F
 
 ## References
 
-- GIFT main paper: [[Paper:-Main-Framework]]
-- Mathematical foundations: [[Paper:-S1-Foundations]]
-- Complete derivations: [[Paper:-S2-Derivations]]
-- Spectral geometry: [[Paper:-Spectral-Geometry]]
+- GIFT main paper: [[Paper-Main-Framework]]
+- Mathematical foundations: [[Paper-S1-Foundations]]
+- Complete derivations: [[Paper-S2-Derivations]]
+- Spectral geometry: [[Paper-Spectral-Geometry]]
 - Code repository: [github.com/gift-framework/core](https://github.com/gift-framework/core)
 
 ---

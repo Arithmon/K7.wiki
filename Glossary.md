@@ -367,9 +367,9 @@ Calculation or result pending refinement.
 ## Cross-References
 
 For more detailed explanations:
-- **Mathematical foundations**: See [[Paper:-S1-Foundations|S1: Foundations]]
-- **Particle physics background**: See [[Paper:-Main-Framework|Main Paper]] Section 1
-- **Experimental values**: See [[Paper:-S2-Derivations|S2: Derivations]]
+- **Mathematical foundations**: See [[Paper-S1-Foundations|S1: Foundations]]
+- **Particle physics background**: See [[Paper-Main-Framework|Main Paper]] Section 1
+- **Experimental values**: See [[Paper-S2-Derivations|S2: Derivations]]
 - **Common questions**: See [[FAQ]]
 
 ## Contributing
@@ -391,4 +391,3 @@ Theorem prover used for formal verification of GIFT exact relations. The [gift-f
 ---
 
 Last updated: v3.3.31 (2026-03-09)
-

@@ -121,10 +121,10 @@ The framework's value, independent of its physical correctness, lies in demonstr
 
 ## References
 
-- Main paper: [[Paper:-Main-Framework]]
-- Mathematical foundations: [[Paper:-S1-Foundations]]
-- Complete derivations: [[Paper:-S2-Derivations]]
-- Spectral geometry: [[Paper:-Spectral-Geometry]]
+- Main paper: [[Paper-Main-Framework]]
+- Mathematical foundations: [[Paper-S1-Foundations]]
+- Complete derivations: [[Paper-S2-Derivations]]
+- Spectral geometry: [[Paper-Spectral-Geometry]]
 - Formal verification: [gift-framework/core](https://github.com/gift-framework/core)
 
 ---

@@ -22,7 +22,7 @@
 | | |
 |---|---|
 | **New here?** | [[Getting Started]] — Pick your path |
-| **Read papers** | [[Paper:-Main-Framework]] — [[Paper:-Explicit-G2-Metric]] — [[Paper:-Spectral-Geometry]] |
+| **Read papers** | [[Paper-Main-Framework]] — [[Paper-Explicit-G2-Metric]] — [[Paper-Spectral-Geometry]] |
 | **Browse predictions** | [[Observable Reference]] — 89 observables with formulas |
 | **Check proofs** | [[Lean Formalization]] — 127-conjunct certificate |
 

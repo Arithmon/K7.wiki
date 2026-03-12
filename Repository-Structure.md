@@ -58,9 +58,9 @@ GIFT/
 |----------------|-------|
 | Framework overview | [[Home]] |
 | Beginner-friendly guide | [[GIFT for Everyone]] |
-| Complete theory | [[Paper:-Main-Framework]] |
-| All derivations | [[Paper:-S2-Derivations]] |
-| Spectral geometry | [[Paper:-Spectral-Geometry]] |
+| Complete theory | [[Paper-Main-Framework]] |
+| All derivations | [[Paper-S2-Derivations]] |
+| Spectral geometry | [[Paper-Spectral-Geometry]] |
 | Companion notebooks | [publications/papers/notebooks/](https://github.com/gift-framework/GIFT/tree/main/publications/papers/notebooks) |
 | Observables data | [observables.csv](https://github.com/gift-framework/GIFT/blob/main/publications/references/observables.csv) |
 | Monte Carlo validation | [publications/validation/](https://github.com/gift-framework/GIFT/tree/main/publications/validation) |
